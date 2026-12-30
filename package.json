@@ -1,0 +1,58 @@
+{
+  "name": "@local/dsh-macos-task-notify",
+  "version": "0.3.1",
+  "private": true,
+  "description": "macOS Notification Center alerts for DSH task outcomes and user actions.",
+  "type": "module",
+  "main": "host.js",
+  "exports": {
+    ".": "./host.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json",
+    "./client": "./client.js"
+  },
+  "files": [
+    "index.js",
+    "self-test.mjs",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "icon.svg",
+    "native/notify.swift",
+    "native/build.mjs",
+    "native/permission.mjs",
+    "host.js",
+    "navigation.js",
+    "client.js"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-workspace",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-primitives"
+      ]
+    }
+  },
+  "scripts": {
+    "test": "node self-test.mjs",
+    "build:macos": "node native/build.mjs",
+    "notifications:status": "node native/permission.mjs",
+    "notifications:authorize": "node native/permission.mjs --authorize"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dream-Tian/dsh-macos-task-notify.git"
+  },
+  "homepage": "https://github.com/Dream-Tian/dsh-macos-task-notify#readme",
+  "bugs": {
+    "url": "https://github.com/Dream-Tian/dsh-macos-task-notify/issues"
+  }
+}

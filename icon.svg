@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <path d="M18 5.5C12.75 5.5 9.25 9.3 9.25 14.5V18.6C9.25 20.6 8.5 22.1 7.05 23.65C6.35 24.4 6.9 25.75 7.95 25.75H28.05C29.1 25.75 29.65 24.4 28.95 23.65C27.5 22.1 26.75 20.6 26.75 18.6V14.5C26.75 9.3 23.25 5.5 18 5.5Z" fill="url(#macNotifyBell)"/>
+  <path d="M14.5 28.3C15.35 30.05 16.55 31 18 31C19.45 31 20.65 30.05 21.5 28.3" stroke="url(#macNotifyBell)" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="27.4" cy="8.6" r="2.4" fill="#4A65E8"/>
+  <defs>
+    <linearGradient id="macNotifyBell" x1="8" y1="7" x2="29" y2="30" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67C7FE"/>
+      <stop offset="1" stop-color="#4A65E8"/>
+    </linearGradient>
+  </defs>
+</svg>

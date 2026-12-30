@@ -1,0 +1,17 @@
+- insert:
+    - id: macos-task-notify
+      name: '@local/dsh-macos-task-notify'
+      config:
+        enabled: true
+        sound: true
+        soundName: Glass
+        responsePreview: true
+        privacyMode: false
+        preciseJump: true
+        foregroundPolicy: important-only
+        notify:
+          completion: true
+          error: true
+          blocked: true
+          goal: true
+          userAction: true
